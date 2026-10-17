@@ -10,6 +10,7 @@ dependencies = [
 ]
 
 [tool.uv]
+python-preference = "only-managed"
 package = false
 
 [tool.ruff.lint.per-file-ignores]
